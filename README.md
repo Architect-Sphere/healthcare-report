@@ -1,4 +1,8 @@
 ﻿# Healthcare Report
 
-Local-only repository. No Git remote is configured.
+Healthcare medical-report service.
+
+GitHub remote:
+
+`https://github.com/Architect-Sphere/healthcare-report.git`
 
